@@ -64,3 +64,13 @@ Precision, recall, and F1-score are not computed because the dataset has no labe
 - `analysis.ipynb` — complete notebook with EDA, preprocessing, both models, comparison, visualizations, and report.
 - `tripadvisor_reviews.csv` — original dataset used for the analysis.
 - `README.md` — project overview and summary of findings.
+
+# Conclusion
+
+This project demonstrates how unsupervised machine learning techniques can be used to identify unusual reviewer behaviour on online review platforms.
+
+By applying Isolation Forest and DBSCAN, the project identifies 16 unique reviewers whose rating patterns differ from the majority of users.
+
+The comparison of both algorithms provides useful insights into different types of unusual rating behaviour. However, these results do not establish that the identified reviewers are fraudulent.
+
+Overall, the project highlights the usefulness of anomaly detection in analysing user behaviour and supporting the reliability of online review platforms.
